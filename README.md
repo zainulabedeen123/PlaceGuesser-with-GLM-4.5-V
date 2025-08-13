@@ -105,6 +105,33 @@ src/
 └── ...
 ```
 
+## Deployment
+
+### Netlify Deployment
+
+1. **Push to GitHub**: Make sure your code is pushed to a GitHub repository
+
+2. **Connect to Netlify**:
+   - Go to [Netlify](https://netlify.com)
+   - Click "New site from Git"
+   - Connect your GitHub repository
+
+3. **Configure Build Settings**:
+   - Build command: `npm run build`
+   - Publish directory: `.next`
+
+4. **Set Environment Variables**:
+   - Go to Site settings → Environment variables
+   - Add: `OPENROUTER_API_KEY` with your OpenRouter API key
+
+5. **Deploy**: Click "Deploy site"
+
+### Vercel Deployment
+
+1. **Install Vercel CLI**: `npm i -g vercel`
+2. **Deploy**: `vercel --prod`
+3. **Set Environment Variables**: Add `OPENROUTER_API_KEY` in Vercel dashboard
+
 ## Contributing
 
 1. Fork the repository
